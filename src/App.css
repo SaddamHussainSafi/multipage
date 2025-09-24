@@ -1,0 +1,359 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom styles for hero section */
+.hero-section {
+  position: relative;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* Hero section overlay - fallback for better browser support */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Make body and html full height for sticky footer */
+html, body {
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Sticky footer */
+.footer {
+  margin-top: auto;
+  position: relative;
+  width: 100%;
+}
+
+.copyright {
+  background-color: #2d2d2d !important;
+  width: 100%;
+  margin: 0;
+}
+
+/* Override Bootstrap button colors */
+.btn-primary {
+  background-color: #6366f1;
+  border-color: #6366f1;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.8);
+  color: white;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: white;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #64748b;
+  border-color: #64748b;
+  border-radius: 6px;
+}
+
+.btn-secondary:hover {
+  background-color: #475569;
+  border-color: #475569;
+}
+
+/* Card styles */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* Services section styles */
+.services-card {
+  width: 100%;
+  max-width: 350px;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.services-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.services-img-bg {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ensure gradient backgrounds display properly */
+.services-img-bg {
+  position: relative;
+  z-index: 1;
+}
+
+.services-card:hover .services-img-bg {
+  transform: scale(1.05);
+}
+
+/* Ensure consistent background image height on all screen sizes */
+@media (max-width: 1200px) {
+  .services-img-bg {
+    height: 200px;
+  }
+}
+
+@media (max-width: 992px) {
+  .services-img-bg {
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-img-bg {
+    height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .services-img-bg {
+    height: 200px;
+  }
+}
+
+.services-card .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.services-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+  text-align: left;
+}
+
+.services-card .card-text {
+  color: #6b7280;
+  line-height: 1.6;
+  flex-grow: 1;
+  text-align: left;
+}
+
+/* Navbar styles */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  background-color: rgba(99, 102, 241, 0.95) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* Footer link styles */
+.footer a {
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #6366f1 !important;
+  text-decoration: none;
+}
+
+/* Social media icons */
+.footer .fab {
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.footer .fab:hover {
+  transform: translateY(-2px);
+  color: #6366f1 !important;
+}
+
+/* Ensure responsiveness */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 80vh;
+    padding: 100px 0;
+  }
+
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-section .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .footer .row {
+    text-align: center;
+  }
+
+  .footer .d-flex {
+    justify-content: center;
+  }
+
+  .card {
+    margin: 0 auto;
+    max-width: 300px;
+  }
+
+  /* Services section mobile alignment */
+  .services-card {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .services-card .card-body,
+  .services-card .card-title,
+  .services-card .card-text {
+    text-align: left;
+  }
+
+  /* Mobile navbar menu alignment */
+  .navbar-collapse {
+    text-align: right;
+  }
+
+  .navbar-nav {
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 70vh;
+    padding: 80px 0;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section .lead {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Loading animation for images */
+img {
+  transition: opacity 0.3s ease;
+}
+
+img[src*="unsplash"] {
+  background-color: #f8f9fa;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
